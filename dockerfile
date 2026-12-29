@@ -4,6 +4,6 @@ WORKDIR /app
 
 COPY . .
 
-RUN javac main.java
+RUN javac HelloWorld.java
 
 CMD ["java", "HelloWorld"]
